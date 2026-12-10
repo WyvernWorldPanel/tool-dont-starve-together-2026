@@ -1,0 +1,15 @@
+{
+  "build": "b5h3-67a050",
+  "stack": [
+    "csharp",
+    "rust",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 119,
+  "rev": "wdp9-fe34"
+}
